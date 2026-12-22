@@ -12,18 +12,18 @@
 ========================================= */
 
 :root {
-    --green: #1B4332;
-    --green-2: #245640;
-    --green-3: #dce9e1;
+    --green: #1746A2;
+    --green-2: #2563EB;
+    --green-3: #E8F0FF;
 
     --gold: #D97706;
     --gold-soft: #fff0d9;
 
-    --ink: #17231d;
-    --muted: #65736b;
+    --ink: #17243B;
+    --muted: #64748B;
     --paper: #F9FAFB;
     --white: #fff;
-    --line: #e5ebe7;
+    --line: #E2E8F0;
 
     --shadow: 0 18px 55px rgba(20,49,35,.10);
 
@@ -120,7 +120,7 @@ a {
     background: rgba(255,255,255,.94);
     backdrop-filter: blur(14px);
 
-    border-bottom: 1px solid rgba(27,67,50,.09);
+    border-bottom: 1px solid rgba(23,70,162,.10);
 }
 
 .nav-wrap {
@@ -169,7 +169,7 @@ a {
     font-weight: 850;
     letter-spacing: -1px;
 
-    box-shadow: 0 7px 18px #1b43322b;
+    box-shadow: 0 7px 18px #1746A22b;
 }
 
 .brand-name {
@@ -201,7 +201,7 @@ a {
     font-size: 13px;
     font-weight: 700;
 
-    color: #405148;
+    color: #475569;
 }
 
 .nav-links a {
@@ -265,9 +265,9 @@ a {
 .btn:hover {
     transform: translateY(-2px);
 
-    box-shadow: 0 10px 24px #d9770633;
+    box-shadow: 0 10px 24px #D9770633;
 
-    background: #bd6505;
+    background: #B45309;
 }
 
 .btn-primary {
@@ -275,7 +275,7 @@ a {
 }
 
 .btn-primary:hover {
-    background: #123426;
+    background: #12377D;
 }
 
 .btn-outline {
@@ -295,7 +295,7 @@ a {
 }
 
 .btn-light:hover {
-    background: #f2f6f3;
+    background: #EFF6FF;
 }
 
 
@@ -304,7 +304,7 @@ a {
 .menu-toggle {
     display: none;
 
-    background: #f1f5f2;
+    background: #EFF6FF;
     border: 0;
     border-radius: 12px;
 
@@ -344,9 +344,9 @@ a {
     background:
         linear-gradient(
             90deg,
-            rgba(10,35,24,.94) 0%,
-            rgba(14,49,33,.82) 48%,
-            rgba(14,49,33,.24) 100%
+            rgba(8,25,67,.94) 0%,
+            rgba(13,45,112,.84) 48%,
+            rgba(13,45,112,.28) 100%
         ),
         url("../images/photograph.jpg") center/cover no-repeat;
 
@@ -473,7 +473,7 @@ a {
 
     padding: 18px 0;
 
-    color: #53645a;
+    color: #64748B;
 
     font-size: 12px;
     font-weight: 750;
@@ -501,7 +501,7 @@ a {
     margin: 0;
     padding: 0;
 
-    background: #eef4ef;
+    background: #EFF6FF;
 
     overflow: hidden;
     line-height: 0;
@@ -649,7 +649,7 @@ h2 {
 
     overflow: hidden;
 
-    box-shadow: 0 5px 20px #183c2810;
+    box-shadow: 0 5px 20px #17366B10;
 
     transition:
         transform .25s ease,
@@ -723,7 +723,7 @@ h2 {
 
     overflow: hidden;
 
-    background: linear-gradient(135deg, #1b4332, #52765f);
+    background: linear-gradient(135deg, #1746A2, #60A5FA);
 
     aspect-ratio: 16 / 10;
 }
@@ -757,7 +757,7 @@ h2 {
 
     background: linear-gradient(
         0deg,
-        #10291dcc,
+        #10264Fcc,
         transparent 75%
     );
 }
@@ -834,7 +834,7 @@ h2 {
     display: flex;
     gap: 11px;
 
-    color: #43554a;
+    color: #475569;
     font-size: 14px;
 }
 
@@ -1043,7 +1043,7 @@ h2 {
 ========================================= */
 
 .video-wrap {
-    background: #10291d;
+    background: #10264F;
 
     border-radius: 24px;
 
@@ -1057,7 +1057,7 @@ h2 {
 
     max-height: 540px;
 
-    background: #10291d;
+    background: #10264F;
 }
 
 .video-caption {
@@ -1128,7 +1128,7 @@ h2 {
 
     background: linear-gradient(
         transparent,
-        #10291dd9
+        #10264Fd9
     );
 }
 
@@ -1196,7 +1196,7 @@ h2 {
 }
 
 .partner-chip {
-    border: 1px dashed #c8d4cc;
+    border: 1px dashed #CBD5E1;
 
     border-radius: 12px;
 
@@ -1204,7 +1204,7 @@ h2 {
 
     background: #fff;
 
-    color: #66756b;
+    color: #64748B;
 
     font-size: 12px;
     font-weight: 750;
@@ -1245,7 +1245,7 @@ h2 {
 .field select {
     width: 100%;
 
-    border: 1px solid #dbe4de;
+    border: 1px solid #CBD5E1;
 
     border-radius: 12px;
 
@@ -1263,7 +1263,7 @@ h2 {
 .field select:focus {
     border-color: var(--green);
 
-    box-shadow: 0 0 0 3px #1b433216;
+    box-shadow: 0 0 0 3px #1746A216;
 }
 
 .field textarea {
@@ -1332,7 +1332,7 @@ h2 {
 ========================================= */
 
 .site-footer {
-    background: #10291d;
+    background: #10264F;
     color: #e1ebe5;
 
     padding: 55px 0 24px;
@@ -1477,7 +1477,7 @@ h2 {
     position: fixed;
     inset: 0;
 
-    background: #07150eef;
+    background: #07152eef;
 
     z-index: 100;
 
@@ -1585,7 +1585,7 @@ h2 {
 
         padding: 14px 22px 22px;
 
-        box-shadow: 0 18px 25px #183c2818;
+        box-shadow: 0 18px 25px #17366B18;
 
         align-items: stretch;
         flex-direction: column;
@@ -1620,7 +1620,7 @@ h2 {
         background:
             linear-gradient(
                 90deg,
-                rgba(10,35,24,.94),
+                rgba(8,25,67,.94),
                 rgba(14,49,33,.72)
             ),
             url("../images/photograph.jpg") center/cover no-repeat;
